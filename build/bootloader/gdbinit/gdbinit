@@ -1,0 +1,2 @@
+source C:/esp/larx_cep/build/bootloader/gdbinit/symbols
+source C:/esp/larx_cep/build/bootloader/gdbinit/connect
